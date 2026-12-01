@@ -16,7 +16,7 @@ from typing import Any, Dict, Optional, Tuple
 import aiohttp
 import certifi
 
-from uc_intg_nasa.config import Config
+from uc_intg_nasa.config import NasaConfig
 
 _LOG = logging.getLogger(__name__)
 
@@ -33,7 +33,7 @@ class NASAClient:
         "donki": 3 * 3600       # 3 hours
     }
 
-    def __init__(self, config: Config):
+    def __init__(self, config: NasaConfig):
         """Initialize NASA client."""
         self._config = config
         self._session: Optional[aiohttp.ClientSession] = None

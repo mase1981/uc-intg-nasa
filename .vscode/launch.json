@@ -5,7 +5,7 @@
             "name": "Python: NASA Mission Control Integration",
             "type": "debugpy",
             "request": "launch",
-            "module": "uc_intg_nasa.driver",
+            "module": "uc_intg_nasa",
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
             "justMyCode": false,

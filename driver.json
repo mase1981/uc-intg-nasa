@@ -1,6 +1,6 @@
 {
   "driver_id": "uc_intg_nasa",
-  "version": "0.1.7",
+  "version": "0.2.0",
   "min_core_api": "0.21.0",
   "name": {
     "en": "NASA Mission Control"
@@ -22,31 +22,19 @@
     },
     "settings": [
       {
-        "id": "api_key",
+        "id": "info",
         "label": {
-          "en": "NASA API Key"
+          "en": "Setup information"
         },
         "field": {
-          "text": {
-            "value": ""
-          }
-        }
-      },
-      {
-        "id": "refresh_interval",
-        "label": {
-          "en": "Refresh Interval (minutes)"
-        },
-        "field": {
-          "number": {
-            "value": 10,
-            "min": 5,
-            "max": 60,
-            "steps": 5
+          "label": {
+            "value": {
+              "en": "Enter your NASA API key and refresh interval on the next screen."
+            }
           }
         }
       }
     ]
   },
-  "release_date": "2025-08-20"
+  "release_date": "2026-12-01"
 }
